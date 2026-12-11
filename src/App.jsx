@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import React from "react";
 import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import {
@@ -34,7 +35,8 @@ export default function App() {
       <Nav />
       <main id="main" tabIndex={-1} key={pathname}>
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<><Home /><Team showPageLink /></>} />
+          <Route path="/team" element={<Team standalone />} />
           <Route path="/products" element={<Products />} />
           <Route path="/products/:slug" element={<Product />} />
           <Route path="/how-it-works" element={<Workflow />} />

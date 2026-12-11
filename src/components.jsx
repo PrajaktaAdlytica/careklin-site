@@ -486,6 +486,7 @@ export function Footer() {
         <div>
           <h3>CareKiln</h3>
           <Link to="/company">About</Link>
+          <Link to="/team/">Team</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/request-pilot">Request a pilot</Link>
           <Link to="/sign-in">Sign in</Link>

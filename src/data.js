@@ -167,6 +167,7 @@ export const faq = [
   ],
 ];
 export const routeMeta = {
+  "/team": ["Team", "Meet the people behind the CareKiln research preview."],
   "/": [
     "A gap in the day. A way forward.",
     "A proposed dispatcher-approved exception desk for missed home-care visits.",
